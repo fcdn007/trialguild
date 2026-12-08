@@ -1,0 +1,36 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# 密钥（含 DEEPSEEK_API_KEY 等）
+.env
+
+# 运行时生成：知识库数据（PubMed/FDA/MIMIC 均可重新生成）、模型、日志、产物
+data/
+.ollama/
+logs/
+outputs/
+.mpl_cache/
+
+# 前端构建产物与依赖
+web/node_modules/
+web/.next/
+web/.npm-cache/
+
+# 抓取原文的临时文件
+article_text.txt
+wx_article.html
+
+# 各类日志
+*.log
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
